@@ -1,6 +1,6 @@
 # To Do List:
 
-* add test
+* add tests
   * calculate likelihood: simulation boundaries A & B
   * show: fix problem with getwd()
 * write vignettes
