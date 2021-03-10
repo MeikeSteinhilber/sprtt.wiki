@@ -6,7 +6,7 @@
 ## write examples
 * [x] seq_ttest
 ## write vignettes
-* [] bild structure
+* [ ] bild structure
 * [ ] seq_ttest
 ## debugging
 * [x] windows/mcOS
