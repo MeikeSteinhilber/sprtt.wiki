@@ -4,13 +4,13 @@
 * [ ] calculate likelihood: simulation boundaries A & B
 * [ ] show: fix problem with getwd()
 ## write examples
-* [ ] seq_ttest
+* [x] seq_ttest
 ## write vignettes
-* [x] bild structure
+* [] bild structure
 * [ ] seq_ttest
 ## debugging
 * [x] windows/mcOS
 * [x] ubuntu16
-* [ ] ubuntu20
+* [x] ubuntu20
 ## try CRAN release
 
