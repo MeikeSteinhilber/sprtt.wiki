@@ -1,5 +1,8 @@
 # To Do List:
 
+## add new arguments
+* [x] na.rm = true
+* [ ] verbose
 ## add tests
 * [ ] calculate likelihood: simulation boundaries A & B
 * [ ] show: fix problem with getwd()
