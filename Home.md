@@ -1,6 +1,6 @@
 # To Do List:
 
-## add new arguments
+## add new arguments ✔️
 * [x] na.rm = true
 * [x] verbose = true
 ## add get_name() function ♦️
@@ -9,12 +9,12 @@
 ## add tests ♦️
 * [x] show: fix problem with getwd()
 * [ ] calculate likelihood: simulation boundaries A & B
-## write examples
+## write examples ✔️
 * [x] seq_ttest
 ## write vignettes ♦️
 * [x] bild structure
 * [ ] seq_ttest
-## debugging
+## debugging ✔️
 * [x] windows/mcOS
 * [x] ubuntu16
 * [x] ubuntu20
