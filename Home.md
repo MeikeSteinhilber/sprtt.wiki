@@ -2,18 +2,22 @@
 
 ## add new arguments
 * [x] na.rm = true
-* [x] verbose
+* [x] verbose = true
+## add get_name() function
+* [ ] understand environments
+* [ ] create working function
 ## add tests
+* [x] show: fix problem with getwd()
 * [ ] calculate likelihood: simulation boundaries A & B
-* [ ] show: fix problem with getwd()
 ## write examples
 * [x] seq_ttest
 ## write vignettes
-* [ ] bild structure
+* [x] bild structure
 * [ ] seq_ttest
 ## debugging
 * [x] windows/mcOS
 * [x] ubuntu16
 * [x] ubuntu20
 ## try CRAN release
+
 
