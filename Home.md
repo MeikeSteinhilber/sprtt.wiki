@@ -2,7 +2,7 @@
 
 ## add new arguments
 * [x] na.rm = true
-* [ ] verbose
+* [x] verbose
 ## add tests
 * [ ] calculate likelihood: simulation boundaries A & B
 * [ ] show: fix problem with getwd()
