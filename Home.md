@@ -3,12 +3,13 @@
 ## add new arguments ✔️
 * [x] na.rm = true
 * [x] verbose = true
-## add get_name() function ♦️
-* [ ] understand environments
-* [ ] create working function
+## add get_name() function ✔️
+* [x] understand environments
+* [ ] create working function => not necessary
 ## add tests ♦️
 * [x] show: fix problem with getwd()
-* [ ] calculate likelihood: simulation boundaries A & B
+* [x] calculate likelihood: simulation boundaries A & B
+* [ ] seq_ttest: same data, but different input -> same result?
 ## write examples ✔️
 * [x] seq_ttest
 ## write vignettes ♦️
