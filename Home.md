@@ -6,10 +6,10 @@
 ## add get_name() function ✔️
 * [x] understand environments
 * [ ] create working function => not necessary
-## add tests ♦️
+## add tests ✔️
 * [x] show: fix problem with getwd()
 * [x] calculate likelihood: simulation boundaries A & B
-* [ ] seq_ttest: same data, but different input -> same result?
+* [x] seq_ttest: same data, but different input -> same result?
 ## write examples ✔️
 * [x] seq_ttest
 ## write vignettes ♦️
