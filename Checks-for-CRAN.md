@@ -19,13 +19,12 @@
    * R CMD check results (explain ERRORs, WARNINGs, NOTEs).
    * Downstream dependencies.
 * [ ] push all commits & merge with master
-* [ ] 
+
 * [ ] release: devtools::release()
-* [ ] 
 
 
 
 
 
 
-* [ ] 
+
