@@ -7,7 +7,7 @@
 * [x] try last time to fix warnings: devtools::check()
    * https://community.rstudio.com/t/qpdf-is-needed-error-package/75485/2
 * [x] check dereverse dependencys: revdepcheck::revdep_check() oder tools::dependsOnPkgs()
-* [c] cran check: check_for_cran()
+* [x] cran check: check_for_cran()
 * [ ] build & check website: pkgdown::build_site()
 * [ ] write NEWS
 * [ ] update documentation
