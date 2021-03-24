@@ -1,11 +1,11 @@
 * [x] check CRAN policy
 * [x] check CRAN checklist
 * [ ] Index: Index.Rmd
-* [ ] update all dependencys: devtools::install_deps()
-* [ ] run examples: devtools::run_examples()
-* [ ] devtools::spell_check()
+* [x] update all dependencys: devtools::install_deps()
+* [x] run examples: devtools::run_examples()
+* [x] devtools::spell_check()
 * [ ] try last time to fix warnings: devtools::check() 
-* [ ] check dereverse dependencys: revdepcheck::revdep_check() oder tools::dependsOnPkgs()
+* [x] check dereverse dependencys: revdepcheck::revdep_check() oder tools::dependsOnPkgs()
 * [ ] cran check: check_for_cran()
 * [ ] build & check website: pkgdown::build_site()
 * [ ] write NEWS
