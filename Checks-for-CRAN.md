@@ -1,5 +1,5 @@
-* [ ] check CRAN policy
-* [ ] check CRAN checklist
+* [x] check CRAN policy
+* [x] check CRAN checklist
 * [ ] Index: Index.Rmd
 * [ ] update all dependencys: devtools::install_deps()
 * [ ] run examples: devtools::run_examples()
