@@ -10,9 +10,13 @@
 * [x] seq_ttest: same data, but different input -> same result?
 ## write examples ✔️
 * [x] seq_ttest
-## write vignettes ♦️
+## write vignettes ✔️
 * [x] bild structure
-* [ ] seq_ttest
+* [x] seq_ttest
+* [x] sequential testing
+* [x] use case
+## NEWS ♦️
+* [] write 1.0.0
 ## debugging ✔️
 * [x] windows/mcOS
 * [x] ubuntu16
