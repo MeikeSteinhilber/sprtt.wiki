@@ -15,8 +15,8 @@
 * [x] seq_ttest
 * [x] sequential testing
 * [x] use case
-## NEWS ♦️
-* [ ] write 1.0.0
+## NEWS ✔️
+* [x] write 1.0.0
 ## debugging ✔️
 * [x] windows/mcOS
 * [x] ubuntu16
@@ -26,5 +26,5 @@
 
 
 
-✔️✖️❗️❣️❤️⭕
+✔️✖️❗️❣️❤️⭕♦️
 
