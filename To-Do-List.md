@@ -16,7 +16,7 @@
 * [x] sequential testing
 * [x] use case
 ## NEWS ♦️
-* [] write 1.0.0
+* [ ] write 1.0.0
 ## debugging ✔️
 * [x] windows/mcOS
 * [x] ubuntu16
