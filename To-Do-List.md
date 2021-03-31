@@ -1,3 +1,5 @@
+## docu:
+* [ ] citation?
 ## add new arguments ✔️
 * [x] na.rm = true
 * [x] verbose = true
